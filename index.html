@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>寶可夢風格RPG遊戲</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="map-container">
+            <div id="map"></div>
+        </div>
+        <div id="battle-container" style="display: none;">
+            <div id="battle-scene">
+                <div id="player-pokemon">
+                    <h3>你的寶可夢</h3>
+                    <div id="player-pokemon-info"></div>
+                </div>
+                <div id="enemy-pokemon">
+                    <h3>野生寶可夢</h3>
+                    <div id="enemy-pokemon-info"></div>
+                </div>
+                <div id="battle-actions">
+                    <button id="attack-btn">攻擊</button>
+                    <button id="run-btn">逃跑</button>
+                </div>
+                <div id="battle-log"></div>
+            </div>
+        </div>
+        <div id="inventory">
+            <h3>背包</h3>
+            <ul id="pokemon-list"></ul>
+        </div>
+        <div id="stats">
+            <h3>狀態</h3>
+            <p>等級: <span id="level">1</span></p>
+            <p>經驗值: <span id="exp">0</span></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
